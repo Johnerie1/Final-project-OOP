@@ -37,14 +37,9 @@ public abstract class Seat{
     protected void setStatus(String status) {
         this.status = status;
     }
+   
+   // Abstract method to be implemented by subclasses  
 
-    //display method
-
-    public void displaySeatInfo() {
-        System.out.println("Seat Number: " + seatNumber);
-        System.out.println("Seat Type: " + seatType);
-        System.out.println("Base Price: " + basePrice);
-        System.out.println("Status: " + status);
-    }
+    public abstract double getPrice();
 
 }
